@@ -1,0 +1,6 @@
+{
+  "collection_id": "avalanche_nature_jam_vol2",
+  "repo": "jbg-avalanche-nature-jam-vol2",
+  "holds": ["promo/avalanche_nature_jam_vol2/", "promo_banner/avalanche_nature_jam_vol2/"],
+  "map": "jackbeatnic.github.io: data/board_hosts.json"
+}
